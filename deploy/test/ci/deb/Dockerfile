@@ -31,7 +31,7 @@ FROM clamav/clamav-debian:1.5.4@sha256:6982509b9e1415bf23cb49d0c55872fdd57fd2b92
 
 # Tags carry no date and move, so the pin is the digest; the tag is for the reader and Dependabot.
 FROM debian:bookworm@sha256:268fb24c39bca92d326dd83ea3abebe4a3f7751c804ffef23bb6d857dd343ff8 AS base-debian-12
-FROM ubuntu:jammy@sha256:9abcaffc92a5279fff3a6a41635c0800ea33e528425fb389658806476e7defde AS base-ubuntu-22.04
+FROM ubuntu:jammy@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb AS base-ubuntu-22.04
 
 FROM base-${LEG}
 
