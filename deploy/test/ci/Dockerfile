@@ -23,7 +23,7 @@
 
 # Only the databases are taken from this stage. Its tags carry no date and are rebuilt daily, so the
 # pin is the digest; the tag is there for the reader and for Dependabot.
-FROM clamav/clamav-debian:1.5.4@sha256:6982509b9e1415bf23cb49d0c55872fdd57fd2b92be33fa26d487da42d322076 AS signatures
+FROM clamav/clamav-debian:1.5.5@sha256:e5e9d956ed5e67841bb82c082f65ffd0057b15d70cbcf3a4524ce2f2ce8fd72e AS signatures
 
 FROM debian:trixie@sha256:9c6e381421d0f48d1b8133e573f33c185ee16cbf505eda9c4a8a4791b25ea8a6
 
