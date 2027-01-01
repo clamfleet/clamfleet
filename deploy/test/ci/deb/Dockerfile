@@ -27,7 +27,7 @@
 
 ARG LEG=debian-12
 
-FROM clamav/clamav-debian:1.5.4@sha256:6982509b9e1415bf23cb49d0c55872fdd57fd2b92be33fa26d487da42d322076 AS signatures
+FROM clamav/clamav-debian:1.5.5@sha256:e5e9d956ed5e67841bb82c082f65ffd0057b15d70cbcf3a4524ce2f2ce8fd72e AS signatures
 
 # Tags carry no date and move, so the pin is the digest; the tag is for the reader and Dependabot.
 FROM debian:bookworm@sha256:268fb24c39bca92d326dd83ea3abebe4a3f7751c804ffef23bb6d857dd343ff8 AS base-debian-12
